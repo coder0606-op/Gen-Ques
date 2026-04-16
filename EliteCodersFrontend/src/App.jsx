@@ -16,6 +16,7 @@ function App() {
       <Router>
         <Nav />
         <Routes>
+          <Route path="/" element={<Home />} />
           <Route path="/home" element={<Home />} />
           <Route path="/login" element={<LoginPage/>}/>
           <Route path="/services" element={<Service />} />
